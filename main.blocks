@@ -1,0 +1,43 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="b{xSlGM@-pq-gaio2I@n">mySprite</variable><variable id="yRA^f,Syp]/1DHqVIz#n">mySprite2</variable><variable type="KIND_SpriteKind" id="+{;?$,U8#!_q-~sHti-l">Player</variable><variable type="KIND_SpriteKind" id="yDOO!-2G,cXLy9;k/JUo">Projectile</variable><variable type="KIND_SpriteKind" id="R~:gw$7^{Q]t+WZ7w9aK">Food</variable><variable type="KIND_SpriteKind" id="~x40:eq~a=d?F4GHV5}?">Enemy</variable></variables><block type="pxt-on-start" id="pnp0vl(l}G!t_PwYgXj{" x="0" y="0"><statement name="HANDLER"><block type="variables_set" id="Xe/2r;HRj6mvcHjb}Lb2"><field name="VAR" id="b{xSlGM@-pq-gaio2I@n">mySprite</field><value name="VALUE"><shadow type="math_number" id="!-=A3+1}2I(QB1|JT-^{"><field name="NUM">0</field></shadow><block type="spritescreate" id="Nbag;LZ$hq_kGU#gyQjN"><value name="img"><shadow type="screen_image_picker" id="YO^LKxt5Xb$_:+T~zWxH"><field name="img">img`
+...............bbbbbbbbbbbbbbbbbbb...............
+...........bbbbdd111111111111111ddbbbb...........
+........bbbd1111111111111111111111111dbbb........
+......bbd11111111dddddddddddddd111111111dbb......
+....bbd1111111ddd11111111111111dddd1111111dbb....
+...bd111111ddd111111111111111111111ddd111111db...
+..bd11111ddd111ddddddddddddddddddd111ddd11111db..
+.bd11111dd111dddd111111111111111dddd111dd11111db.
+.b11111d111ddd111111111111111111111ddd111d11111b.
+bd11111d1ddd1111111111111111111111111ddd1111111db
+b11111d1ddd111111111111111111111111111ddd1d11111b
+b11111ddddd111111111111111111111111111ddddd11111b
+b11111ddddd111111111111111111111111111dddbd11111b
+b111111dddd111111111111111111111111111dddb111111b
+bd111111dddd1111111111111111111111111dddbd11111db
+.b1111111dddd11111111111111111111111dddbd111111b.
+.bd1111111dbbdd1111111111111111111dddbbd111111db.
+..bd11111111dbbdd111111111111111dddbbd1111111db..
+...bd111111111dbbbbbbdddddddddddddd111111111db...
+....bbd11111111111dbbbbbbbbbddd11111111111dbb....
+......bbdd11111111111111111111111111111ddbb......
+........bbbdd11111111111111111111111ddbbb........
+...........bbbbbddd11111111111dddbbbbb...........
+................bbbbbbbbbbbbbbbbb................
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="175.Zqd`QEE2Wi!([o0G"><field name="MEMBER">Player</field></shadow></value></block></value><next><block type="set_current_tilemap" id="}`mE+vlE}6!@{67@D%d|"><value name="tilemap"><shadow type="tiles_tilemap_editor" id="EGLy:!#*feBA`Uvv14ck"><field name="tilemap">tilemap`level1`</field><data>{"commentRefs":[],"fieldData":{"tilemap":"level1"}}</data></shadow></value><next><block type="hudsetScore" id="1k{F!wOe)sjs8yKz?cAw"><value name="value"><shadow type="math_number" id="}m0=rcE+.B~[S#pjeUSN"><field name="NUM">0</field></shadow></value><next><block type="gameSplash" id="!!QYJ2{kseW:NO6u1Ach"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><value name="title"><shadow type="text" id="hf[_5q.2B`0?2/VY5Ypl"><field name="TEXT">In this game, you are to poor to afford a bucket, so you use a dinner plate</field></shadow></value><value name="subtitle"><shadow type="text" id="V0t|xa%FUqX1l~p9lEXY"><field name="TEXT"></field></shadow></value></block></next></block></next></block></next></block></statement></block><block type="gameinterval" id="J6X},Y;@0DumvV5|05$f" x="34" y="305"><value name="period"><shadow type="timePicker" id=".c!kXe+V{r?y)TE`4Um}"><field name="ms">4000</field></shadow></value><statement name="HANDLER"><block type="variables_set" id="E4^?XMHtzy-!1~!+e!p]"><field name="VAR" id="yRA^f,Syp]/1DHqVIz#n">mySprite2</field><value name="VALUE"><shadow type="math_number" id="dh[F7bD]W;DJF{}#GsQc"><field name="NUM">0</field></shadow><block type="spritescreate" id="$rr!//]9+?3}bqn)/0?7"><value name="img"><shadow type="screen_image_picker" id="s=5wqrgHlL3cQo{6(X8j"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . 8 . . . . . . . . 
+. . . . . . 8 8 8 . . . . . . . 
+. . . . . 8 8 8 8 8 . . . . . . 
+. . . . . 8 8 8 8 8 . . . . . . 
+. . . . . 8 8 8 8 8 . . . . . . 
+. . . . . 8 8 8 8 8 . . . . . . 
+. . . . . 8 8 8 8 8 . . . . . . 
+. . . . . . 8 8 8 . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="g^M^J(b[ydRh!*%Mh`q{"><field name="MEMBER">Food</field></shadow></value></block></value><next><block type="spritesetpos" id="pXlc(@)^c})*V.1%f:D1"><value name="sprite"><block type="variables_get" id="4(CLq{3M#lX_(SScqKdg"><field name="VAR" id="yRA^f,Syp]/1DHqVIz#n">mySprite2</field></block></value><value name="x"><shadow type="positionPicker" id="9peYrj1A%JMdpAA,gT|d"><field name="index">77</field></shadow></value><value name="y"><shadow type="positionPicker" id="i!mAU94hpn{X6ej.gwSi"><field name="index">18</field></shadow></value><next><block type="Sprite_blockCombine_set" id="DnZyQx0bK}xQbITlhgEY"><field name="property">Sprite.vy@set</field><value name="mySprite"><block type="variables_get" id="IIAfLEucT2]Vr58d2(W?"><field name="VAR" id="yRA^f,Syp]/1DHqVIz#n">mySprite2</field></block></value><value name="value"><shadow type="math_number" id="!)y!!Upq_sP%}9aX0_-Y"><field name="NUM">100</field></shadow></value></block></next></block></next></block></statement></block><block type="spritesoverlap" id="CUrl+D)SF,~f=-zcyk7r" x="-25" y="644"><value name="HANDLER_DRAG_PARAM_sprite"><block type="argument_reporter_custom" id="JV}C)YMB/Gk|9MO5KDBo" deletable="false"><mutation typename="Sprite"></mutation><field name="VALUE">sprite</field></block></value><value name="kind"><shadow type="spritekind" id="J.j=v[5gulfy|#Y4i92/"><field name="MEMBER">Player</field></shadow></value><value name="HANDLER_DRAG_PARAM_otherSprite"><block type="argument_reporter_custom" id="P$Di#e+I]YWFW8)YSDUV" deletable="false"><mutation typename="Sprite"></mutation><field name="VALUE">otherSprite</field></block></value><value name="otherKind"><shadow type="spritekind" id="K~7]wP_h-ae{KZA[`pt("><field name="MEMBER">Food</field></shadow></value><statement name="HANDLER"><block type="hudChangeScoreBy" id="UBKkhNvsmV9{{8{C}f:d"><value name="value"><shadow type="math_number" id="?.EQxaljw-!zxZ:Nbo=w"><field name="NUM">1</field></shadow></value><next><block type="spritedestroy2" id="u9Ic5pc{-Ut/271gin}C"><mutation xmlns="http://www.w3.org/1999/xhtml" _expanded="0" _input_init="true"></mutation><field name="effect">effects.spray</field><value name="sprite"><block type="variables_get" id="_(7K0pV3@bDcS0Pz#gO."><field name="VAR" id="yRA^f,Syp]/1DHqVIz#n">mySprite2</field></block></value><value name="duration"><shadow type="timePicker" id="g3s9`$QCA+3!05lzZx!C"><field name="ms">500</field></shadow></value><next><block type="music_playable_play" id="w:X7]j?;~9J#nF,E`/v@"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_song_field_editor" id="h`pxeOzm!wc1tFw-6wta"><field name="song">hex`00780004080200`</field><data>{"commentRefs":[],"fieldData":{"song":null}}</data></shadow><block type="music_song_field_editor" id=",?BW[eE`?Q6Fmp@?Kazy"><field name="song">hex`0078000408020109010e02026400000403780000040a000301000000640001c80000040100000000640001640000040100000000fa0004af00000401c80000040a00019600000414000501006400140005010000002c0104dc00000401fa0000040a0001c8000004140005d0076400140005d0070000c800029001f40105c201f4010a0005900114001400039001000005c201f4010500058403050032000584030000fa00049001000005c201f4010500058403c80032000584030500640005840300009001049001000005c201f4010500058403c80064000584030500c8000584030000f40105ac0d000404a00f00000a0004ac0d2003010004a00f0000280004ac0d9001010004a00f0000280002d00700040408070f0064000408070000c80003c800c8000e7d00c80019000e64000f0032000e78000000fa00032c01c8000ee100c80019000ec8000f0032000edc000000fa0003f401c8000ea901c80019000e90010f0032000ea4010000fa0001c8000004014b000000c800012c01000401c8000000c8000190010004012c010000c80002c800000404c8000f0064000496000000c80002c2010004045e010f006400042c010000640002c409000404c4096400960004f6090000f40102b80b000404b80b64002c0104f40b0000f401022003000004200300040a000420030000ea01029001000004900100040a000490010000900102d007000410d0076400960010d0070000c8000600000001000104`</field><data>{"commentRefs":[],"fieldData":{"song":null}}</data></block></value></block></next></block></next></block></statement></block></xml>
